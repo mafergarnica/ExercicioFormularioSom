@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Quiz - SitComs</title>
+</head>
+<body>
+    <header>
+        <h1>Quiz Interativo: Vamos ver o quanto você conhece sobe nossos clássicos preferidos!</h1>
+    </header>
+    <main>
+        <h1>Teste seus conhecimentos sobre sitcoms!</h1>
+        <form id="quiz-form">
+            <section>
+                <h3>1. Qual foi o episódio mais assistido de Friends?</h3>
+                <label>
+                    <input type="radio" name="q1" value="A" onclick="desabilitarOptions('q1'), playSound()" required>
+                    A) "Aquele em que todos ficam sabendo"
+                </label><br>
+                <label>
+                    <input type="radio" name="q1" value="B" onclick="desabilitarOptions('q1'), playSound()" required>
+                    B) "Aquele depois do Super Bowl"
+                </label><br>
+                <label>
+                    <input type="radio" name="q1" value="C" onclick="desabilitarOptions('q1'), playSound()" required>
+                    C) "Aquele com o vídeo de formatura"
+                </label><br>
+                <label>
+                    <input type="radio" name="q1" value="D" onclick="desabilitarOptions('q1'), playSound()" required>
+                    D) "Aquele com o pedido de noivado: Parte um"
+                </label><br>
+                <label>
+                    <input type="radio" name="q1" value="E" onclick="desabilitarOptions('q1'), playSound()" required>
+                    E) "Aquele com o pedido de noivado: Parte dois"
+                </label><br>
+            </section>
+
+            <section>
+                <h3>2. Qual super-herói teve uma referência ou participação especial em todos os episódios de Seinfeld?</h3>
+                <label>
+                    <input type="radio" name="q2" value="A" onclick="desabilitarOptions('q2'), playSound()" required>
+                    A) Batman
+                </label><br>
+                <label>
+                    <input type="radio" name="q2" value="B" onclick="desabilitarOptions('q2'), playSound()" required>
+                    B) Capitão América
+                </label><br>
+                <label>
+                    <input type="radio" name="q2" value="C" onclick="desabilitarOptions('q2'), playSound()" required>
+                    C) Homem-Aranha
+                </label><br>
+                <label>
+                    <input type="radio" name="q2" value="D" onclick="desabilitarOptions('q2'), playSound()" required>
+                    D) Superman
+                </label><br>
+                <label>
+                    <input type="radio" name="q2" value="E" onclick="desabilitarOptions('q2'), playSound()" required>
+                    E) Lanterna Verde
+                </label><br>
+            </section>
+
+            <section>
+                <h3>3. Esta série apresentava o personagem principal tendo primos chamados Carlton, Ashley e Hilary. Qual o nome da série?</h3>
+                <label>
+                    <input type="radio" name="q3" value="A" onclick="desabilitarOptions('q3'), playSound()" required>
+                    A) Todo Mundo Odeia o Chris
+                </label><br>
+                <label>
+                    <input type="radio" name="q3" value="B" onclick="desabilitarOptions('q3'), playSound()" required>
+                    B) Um Maluco no Pedaço
+                </label><br>
+                <label>
+                    <input type="radio" name="q3" value="C" onclick="desabilitarOptions('q3'), playSound()" required>
+                    C) Full House
+                </label><br>
+                <label>
+                    <input type="radio" name="q3" value="D" onclick="desabilitarOptions('q3'), playSound()" required>
+                    D) Modern Family
+                </label><br>
+                <label>
+                    <input type="radio" name="q3" value="E" onclick="desabilitarOptions('q3'), playSound()" required>
+                    E) Super Store
+                </label><br>
+            </section>
+
+            <section>
+                <h3>4. Qual personagem de Big Bang Theory teve uma série spinoff criada sobre sua juventude?</h3>
+                <label>
+                    <input type="radio" name="q4" value="A" onclick="desabilitarOptions('q4'), playSound()" required>
+                    A) Leonard
+                </label><br>
+                <label>
+                    <input type="radio" name="q4" value="B" onclick="desabilitarOptions('q4'), playSound()" required>
+                    B) Penny
+                </label><br>
+                <label>
+                    <input type="radio" name="q4" value="C" onclick="desabilitarOptions('q4'), playSound()" required>
+                    C) Raj
+                </label><br>
+                <label>
+                    <input type="radio" name="q4" value="D" onclick="desabilitarOptions('q4'), playSound()" required>
+                    D) Sheldon
+                </label><br>
+                <label>
+                    <input type="radio" name="q4" value="E" onclick="desabilitarOptions('q4'), playSound()" required>
+                    E) Howard
+                </label><br>
+            </section>
+
+            <section>
+                <h3>5. Qual dos personagens abaixo não fazem parte do sitcom Modern Family?</h3>
+                <label>
+                    <input type="radio" name="q5" value="A" onclick="desabilitarOptions('q5'), playSound()" required>
+                    A) Gloria
+                </label><br>
+                <label>
+                    <input type="radio" name="q5" value="B" onclick="desabilitarOptions('q5'), playSound()" required>
+                    B) Phil
+                </label><br>
+                <label>
+                    <input type="radio" name="q5" value="C" onclick="desabilitarOptions('q5'), playSound()" required>
+                    C) Mitchell
+                </label><br>
+                <label>
+                    <input type="radio" name="q5" value="D" onclick="desabilitarOptions('q5'), playSound()" required>
+                    D) Michael
+                </label><br>
+                <label>
+                    <input type="radio" name="q5" value="E" onclick="desabilitarOptions('q5'), playSound()" required>
+                    E) Luke
+                </label><br>
+            </section>
+
+            <section>
+                <h3>6. Qual seriado apresenta a fala "estávamos em um intervalo" e qual personagem a diz?</h3>
+                <label>
+                    <input type="radio" name="q6" value="A" onclick="desabilitarOptions('q6'), playSound()" required>
+                    A) Chandler, em Friends
+                </label><br>
+                <label>
+                    <input type="radio" name="q6" value="B" onclick="desabilitarOptions('q6'), playSound()" required>
+                    B) Ross, em Friends
+                </label><br>
+                <label>
+                    <input type="radio" name="q6" value="C" onclick="desabilitarOptions('q6'), playSound()" required>
+                    C) Ted, em How I Met Your Mother
+                </label><br>
+                <label>
+                    <input type="radio" name="q6" value="D" onclick="desabilitarOptions('q6'), playSound()" required>
+                    D) Leonard, em Big Bang Theory
+                </label><br>
+                <label>
+                    <input type="radio" name="q6" value="E" onclick="desabilitarOptions('q6'), playSound()" required>
+                    E) Michael, em The Office
+                </label><br>
+            </section>
+
+            <section>
+                <h3>7. Qual sitcom é baseada em uma sitcom mais antiga chamada Love, American Style?</h3>
+                <label>
+                    <input type="radio" name="q7" value="A" onclick="desabilitarOptions('q7'), playSound()" required>
+                    A) Cheers
+                </label><br>
+                <label>
+                    <input type="radio" name="q7" value="B" onclick="desabilitarOptions('q7'), playSound()" required>
+                    B) Three’s Company
+                </label><br>
+                <label>
+                    <input type="radio" name="q7" value="C" onclick="desabilitarOptions('q7'), playSound()" required>
+                    C) Happy Days
+                </label><br>
+                <label>
+                    <input type="radio" name="q7" value="D" onclick="desabilitarOptions('q7'), playSound()" required>
+                    D) The Brady Bunch
+                </label><br>
+                <label>
+                    <input type="radio" name="q7" value="E" onclick="desabilitarOptions('q7'), playSound()" required>
+                    E) Mork & Mindy
+                </label><br>
+            </section>
+
+            <section>
+                <h3>8. Uma das primeiras sitcoms dos anos 50 apresentava uma ruiva excêntrica casada com um líder de banda. Como se chamava?</h3>
+                <label>
+                    <input type="radio" name="q8" value="A" onclick="desabilitarOptions('q8'), playSound()" required>
+                    A) Leave It to Beaver
+                </label><br>
+                <label>
+                    <input type="radio" name="q8" value="B" onclick="desabilitarOptions('q8'), playSound()" required>
+                    B) Bewitched
+                </label><br>
+                <label>
+                    <input type="radio" name="q8" value="C" onclick="desabilitarOptions('q8'), playSound()" required>
+                    C) I Love Lucy
+                </label><br>
+                <label>
+                    <input type="radio" name="q8" value="D" onclick="desabilitarOptions('q8'), playSound()" required>
+                    D) The Honeymooners
+                </label><br>
+                <label>
+                    <input type="radio" name="q8" value="E" onclick="desabilitarOptions('q8'), playSound()" required>
+                    E) Gilligan’s Island
+                </label><br>
+            </section>
+
+            <section>
+                <h3>9. Quem foi o primeiro ator a ser indicado ao Emmy pelo mesmo personagem em três sitcoms diferentes?</h3>
+                <label>
+                    <input type="radio" name="q9" value="A" onclick="desabilitarOptions('q9'), playSound()" required>
+                    A) Ted Danson
+                </label><br>
+                <label>
+                    <input type="radio" name="q9" value="B" onclick="desabilitarOptions('q9'), playSound()" required>
+                    B) John Mahoney
+                </label><br>
+                <label>
+                    <input type="radio" name="q9" value="C" onclick="desabilitarOptions('q9'), playSound()" required>
+                    C) Kelsey Grammer
+                </label><br>
+                <label>
+                    <input type="radio" name="q9" value="D" onclick="desabilitarOptions('q9'), playSound()" required>
+                    D) Bob Newhart
+                </label><br>
+                <label>
+                    <input type="radio" name="q9" value="E" onclick="desabilitarOptions('q9'), playSound()" required>
+                    E) Alan Alda
+                </label><br>
+            </section>
+
+            <section>
+                <h3>10. Qual seriado cômico icônico sobre uma família pré-histórica estreou em 1960?</h3>
+                <label>
+                    <input type="radio" name="q10" value="A" onclick="desabilitarOptions('q10'), playSound()" required>
+                    A) Os Jetsons
+                </label><br>
+                <label>
+                    <input type="radio" name="q10" value="B" onclick="desabilitarOptions('q10'), playSound()" required>
+                    B) Os Flintstones
+                </label><br>
+                <label>
+                    <input type="radio" name="q10" value="C" onclick="desabilitarOptions('q10'), playSound()" required>
+                    C) Família Dinossauro
+                </label><br>
+                <label>
+                    <input type="radio" name="q10" value="D" onclick="desabilitarOptions('q10'), playSound()" required>
+                    D) A Caverna do Dragão
+                </label><br>
+                <label>
+                    <input type="radio" name="q10" value="E" onclick="desabilitarOptions('q10'), playSound()" required>
+                    E) O Show do Pernalonga
+                </label><br>
+            </section>
+
+            <button type="button" id="submitQuizId" onclick="submitQuiz()">Enviar Respostas</button>
+            <button type="button" id="resetButton" onclick="resetQuiz()" disabled>Responder Novamente</button>
+
+        </form>
+
+        <audio src="./som/ganhou.mp3" id="venceuSom" preload="auto"></audio>
+        <audio src="som/0-03.mp3" id="perdeuSom" preload="auto"></audio>
+        <audio src="som/03-05.mp3" id="meioPerdeuSom" preload="auto"></audio>
+        <audio src="som/05-08.mp3" id="meioGanhouSom" preload="auto"></audio>
+        <audio src="som/seleciona.mp3" id="selecionaSom" preload="auto"></audio>
+
+        <section id="resultado"></section>
+    </main>
+    <script src="script.js"></script>
+    
+</body>
+</html>
